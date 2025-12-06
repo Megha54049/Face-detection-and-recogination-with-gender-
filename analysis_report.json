@@ -1,0 +1,10 @@
+{
+  "total_detections": 3955,
+  "unique_tracks": 64,
+  "gender_distribution": {
+    "Male": 2399,
+    "Female": 1556
+  },
+  "avg_track_duration_seconds": 2.503645833333333,
+  "max_track_duration_seconds": 16.333333333333332
+}
